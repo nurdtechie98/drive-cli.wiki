@@ -1,5 +1,3 @@
-# How to install ?
-
 ## for usage  
 If you need to just use drive-cli directly, Drive-cli has a published pip package which you can use to get your installation done directly.
 
