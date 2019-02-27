@@ -1,8 +1,8 @@
-#### [How to install ?](https://github.com/nurdtechie98/drive-cli/wiki/How-to-install-%3F#how-to-install-)
+### [How to install ?](https://github.com/nurdtechie98/drive-cli/wiki/How-to-install-%3F#how-to-install-)
   * [for usage](https://github.com/nurdtechie98/drive-cli/wiki/How-to-install-%3F#for-usage)
   * [for development](https://github.com/nurdtechie98/drive-cli/wiki/How-to-install-%3F#for-development)
 
-#### [How to use ?](https://github.com/nurdtechie98/drive-cli/wiki/How-to-use-%3F)
+### [How to use ?](https://github.com/nurdtechie98/drive-cli/wiki/How-to-use-%3F)
   * [help](https://github.com/nurdtechie98/drive-cli/wiki/How-to-use-%3F#help)
   * [login](https://github.com/nurdtechie98/drive-cli/wiki/How-to-use-%3F#login)
   * [view-files](https://github.com/nurdtechie98/drive-cli/wiki/How-to-use-%3F#view-files)
