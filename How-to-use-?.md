@@ -28,21 +28,83 @@ The following commands are available at this point of time in drive-cli.
   ```
 
 ## login
+It will open your browser and ask you to give permission to access  your google drive.
+<p align="center">
+    <img src="Demo.gif">
+</p>
+```sh
+$ drive login #normal
 
+$ drive --remote login #remote login
+
+Usage: drive [remote or not] login [OPTIONS]
+
+remote:
+  --remote if you need to login to drive,on remote server without access to browser use this, it gives out a alter-link to login. 
+Options:
+  --help  Show this message and exit.
+```
 ## view-files
 
 ## clone
 
 ## add_remote
+It will upload all files present in your current directory to your google drive.
+```sh
+$ drive add_remote 
+Usage: drive add_remote [OPTIONS]
 
+  add_remote: create remote equivalent for existing file/folder in local
+  device
+
+Options:
+  --file TEXT  specify the partcular file to uploaded else entire directory is
+               uploaded
+  --pid TEXT   specify particular folder id/sharing_link of the folder under
+               which remote must must be added
+  --help       Show this message and exit.
+```
 ## cat
 
 ## rm
 
 ## ls
+List all the files present in the current directory only if the directory is set as remote to the directory in drive.
 
+```sh
+$ drive ls 
+Usage: drive ls [OPTIONS]
+
+  ls: Print files belonging to a folder in the drive folder of the current
+  directory
+
+Options:
+  --help  Show this message and exit.
+```
 ## status
+It shows any changes done(creation,deletion,changes) to the directory after it was last uploaded.
+The directory must be set as remote (add_remote)
+```sh
+$ drive status
+Usage: drive status [OPTIONS]
 
+  status: get a change log of files changed since you had the last
+  sync(push/pull/clone)
+
+Options:
+  --help  Show this message and exit.
+```
 ## pull
 
 ## push
+It pushes any changes done to the directory to the drive.
+```sh
+$ drive push
+Usage: drive push [OPTIONS]
+
+  push the latest changes from your local folder that has been added/cloned
+  to google drive.
+
+Options:
+  --help  Show this message and exit.
+```
