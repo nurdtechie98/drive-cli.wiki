@@ -67,7 +67,7 @@ Options:
   --help       Show this message and exit.
 ```
 ## cat
-Cat (concatenate) reads data from file and give their content as standard output.
+Cat (concatenate) reads data from file and give their content as standard output without having to downloading the file itself.
 ```
 $ drive cat 
 Usage: drive cat [OPTIONS] LINK
