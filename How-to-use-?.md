@@ -47,8 +47,35 @@ Options:
   --help  Show this message and exit.
 ```
 ## view-files
+ It displays all the files present in your drive recursively in the order of time stamp i.e. most recently used on top.
+  ```sh
+  $ drive view-files
+  Usage: drive view-files [OPTIONS]
+
+  view-files: Filter based list of the names and ids of the first 10 files
+  the user has access to
+
+Options:
+  --name   provide username in whose repos are to be listed.
+  --types  provide username in whose repos are to be listed.
+  --pid    provide parent file ID or sharing link and list its child
+           file/folders.
+  --help   Show this message and exit.
+  ```
+
 
 ## clone
+ Downloads the file directory into the local machine
+ ```sh
+ $ drive clone fileID
+ Usage: drive clone [OPTIONS] PAYLOAD
+
+  clone: download a file/folder  using either the sharing link or using the
+  file ID  for the file
+
+Options:
+  --help  Show this message and exit.
+```
 
 ## add_remote
 It will upload all files present in your current directory to your google drive.
@@ -93,6 +120,21 @@ Usage:
     odt
 ```
 ## rm
+  This commands delete a particular file or folder
+  
+  ```sh
+    Usage: drive rm [OPTIONS]
+
+  rm: delete a particular file/folder from the directory in the remote drive
+
+Options:
+  --file TEXT  specify the partcular file to deleted else entire directory is
+               deleted
+  --id TEXT    delete untracked file directly using id or sharing link, can be
+               used even for unlinked files
+  --help       Show this message and exit.
+  
+  ```
 
 ## ls
 List all the files present in the current directory only if the directory is set as remote to the directory in drive.
@@ -152,3 +194,39 @@ Usage: drive push [OPTIONS]
 Options:
   --help  Show this message and exit.
 ```
+## History
+Provides history of use of various functions in drive-cli for the current session
+
+```sh
+$ drive history
+Usage: drive history [OPTIONS]
+
+Options:
+  --date TEXT  specify the date to filter out your history
+  --clear      clear entire histroy
+  --help       Show this message and exit.
+```
+
+ ## share
+ ```sh
+ Usage: drive share [OPTIONS] FID
+
+  share file/folder using using either the sharing link or using the file ID
+
+Options:
+  --role TEXT     provide role to grant permission accordingly, following
+                  roles are currently allowed :
+                  * owner
+                  * writer
+                  * reader
+                  [Default]:reader
+  --type TEXT     type of grantee, following are currently available :
+                  * user
+                  * group
+                  * anyone
+                  [Default]:user
+  --message TEXT  provide a short message you want to send
+                  [Default]:'shared
+                  via drive-cli'
+  --help          Show this message and exit.
+ ```
