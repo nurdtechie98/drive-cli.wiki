@@ -194,7 +194,7 @@ Usage: drive push [OPTIONS]
 Options:
   --help  Show this message and exit.
 ```
-## History
+## history
 Provides history of use of various functions in drive-cli for the current session
 
 ```sh
